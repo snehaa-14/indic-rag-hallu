@@ -4,6 +4,15 @@ Dated log of what was done, what broke, and what's next. Newest first.
 
 ---
 
+## 2026-12-20
+
+**Done**
+
+- #131: Added a reproducible evidence-overlap guard threshold figure generated
+from `results/m1/guard_natural.json`, with distinct line styles and markers,
+the chosen threshold, regression tests and a link under D-061 explaining
+the proxy-faithful limitation.
+
 ## 2026-12-19
 
 **Done**
